@@ -1,10 +1,10 @@
-Relevamiento 2026-12-05
-- Coto: catálogo OK (15904 productos)
-- Coto: compra mensual OK (50/52)
-- Carrefour: catálogo OK (13399 productos)
+Relevamiento 2026-12-06
+- Coto: catálogo OK (15907 productos)
+- Coto: compra mensual OK (51/52)
+- Carrefour: catálogo OK (13230 productos)
 - Carrefour: compra mensual OK (51/52)
-- Jumbo: catálogo OK (10878 productos)
+- Jumbo: catálogo OK (10600 productos)
 - Jumbo: compra mensual OK (52/52)
 - Cepro: catálogo FALLÓ (HTTP 403 https://ceprosg.com.ar/wp-json/wc/store/v1/products?per_page=100&page=1); se mantiene el anterior
 - Cepro: compra mensual FALLÓ (0/52); se mantiene la anterior
-Productos en el catálogo unificado: 26433 (9606 en más de un súper)
+Productos en el catálogo unificado: 26280 (9479 en más de un súper)
